@@ -130,7 +130,7 @@ img.full{width:100%;height:auto;border-radius:8px;margin-top:30px}
 .wkick{margin:0;color:#ef5a3c;font-weight:800;font-size:13px}
 .wroute{margin:0 0 10px;color:#0a5c8a;font-weight:600;font-size:14px}
 .wcard p{margin:0 0 10px}
-.wsign{font-weight:800;text-align:right;color:#0a5c8a}
+.wfine{font-size:12px;font-style:italic;color:#4d6a7a;border-top:1px dashed #cfe3ea;padding-top:8px}.wsign{font-weight:800;text-align:right;color:#0a5c8a}
 .wname{display:block;font-size:13px;color:#4d6a7a;margin:6px 0 12px}.wname input{width:100%;margin-top:4px;background:#eef6f8;color:#08263a}
 .wgo{width:100%;font-size:17px;min-height:48px}
 @media(prefers-reduced-motion:no-preference){.wcard{animation:pop .5s cubic-bezier(.2,1.4,.4,1)}@keyframes pop{from{transform:scale(.85);opacity:0}}}
@@ -213,12 +213,14 @@ img.full{width:100%;height:auto;border-radius:8px;margin-top:30px}
 <section id="v-portugues"></section>
 </main>
 <div class="welcome hide" id="welcome" role="dialog" aria-modal="true" aria-labelledby="wt"><canvas id="confetti" aria-hidden="true"></canvas>
-<div class="wcard"><p class="wkick">MSC Splendida · 11 al 19 de diciembre</p><h2 id="wt">¡Felicitaciones! Fuiste elegido para compartir este crucero conmigo</h2>
+<div class="wcard"><p class="wkick">🎟️ Invitación exclusiva · MSC Splendida · 11 al 19 de diciembre</p><h2 id="wt">Tenés el privilegio de viajar conmigo</h2>
+<p>De todas las personas del mundo, fuiste el elegido para compartir 8 noches en altamar con el mismísimo Facu. Un honor que muy pocos reciben (bueno, uno solo).</p>
 <p class="wroute">Buenos Aires → Río → Ilhabela → Camboriú → Punta del Este</p>
-<p>En esta app, desarrollada por mí, vas a tener todo lo que necesitás: el itinerario día por día, un mapa interactivo del barco, los programas diarios, tips para pasarla bien y hasta una mini guía de frases en portugués.</p>
-<p class="wsign">Facu</p>
+<p>Y como corresponde a semejante privilegio, tu anfitrión desarrolló una app exclusiva para vos: el itinerario día por día, un mapa interactivo del barco, los programas diarios, desafíos, tips para pasarla bien y hasta una mini guía de frases en portugués.</p>
+<p class="wfine">Pase personal e intransferible. Válido solo para el acompañante elegido.</p>
+<p class="wsign">Facu · tu anfitrión</p>
 <label class="wname">¿Cómo te llamás?<input id="wname" autocomplete="given-name" placeholder="Tu nombre"></label>
-<button class="btn wgo" id="wgo">Subir a bordo</button></div></div>
+<button class="btn wgo" id="wgo">Acepto el privilegio</button></div></div>
 <div class="modal hide" id="modal" role="dialog" aria-modal="true"><div class="mcard"><button id="mclose" aria-label="Cerrar">×</button><div id="mbody"></div></div></div>
 <script>
 {
